@@ -1,0 +1,41 @@
+[
+  {
+    "numeroNomina": "100",
+    "nombre": "Francisco Sanchez",
+    "diasSeleccionados": [
+      "Lunes",
+      "Miércoles",
+      "Viernes",
+      "Martes"
+    ],
+    "fechaHora": "8/11/2025, 6:59:42 p.m."
+  },
+  {
+    "numeroNomina": "100",
+    "nombre": "Francisco Sanchez",
+    "diasSeleccionados": [
+      "Lunes",
+      "Miércoles",
+      "Viernes",
+      "Martes"
+    ],
+    "fechaHora": "8/11/2025, 6:59:44 p.m."
+  },
+  {
+    "numeroNomina": "100",
+    "nombre": "Francisco Sanchez",
+    "diasSeleccionados": [
+      "Viernes"
+    ],
+    "fechaHora": "9/11/2025, 2:24:58 p.m."
+  },
+  {
+    "numeroNomina": "3836",
+    "nombre": "Lizbeth Sarahi Sustaita Pérez",
+    "diasSeleccionados": [
+      "Martes",
+      "Jueves"
+    ],
+    "fechaHora": "9/11/2025, 2:26:48 p.m."
+  }
+]
